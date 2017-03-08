@@ -1,4 +1,4 @@
 <ul>
-<li>[[home|]]</li>
-<li>[[Partner Websites|]]</li>
+<ol>[[home|]]</ol>
+<ol>[[Partner Websites|]]</ol>
 </ul>
