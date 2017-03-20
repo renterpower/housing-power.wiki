@@ -3,7 +3,7 @@ The following websites are used to find information regarding properties.
 <li>[[http://newschicago.org/|http://newschicago.org/]]<br/> Enter Property Address into newschicago.org. Get PIN number</li>
 <li>[[http://cookrecorder.com/search-our-records/|http://cookrecorder.com/search-our-records/]]<br/>
 Go to Cook County Recorder of Deeds. Drag mouse over 'Search Criteria', click' 'Property Identification Number (PIN) Search'</li>
-<li>[[https://www.ilsos.gov/corporatellc/CorporateLlcController|https://www.ilsos.gov/corporatellc/CorporateLlcController]]><br />
+<li>[[https://www.ilsos.gov/corporatellc/CorporateLlcController|https://www.ilsos.gov/corporatellc/CorporateLlcController]]<br />
 Enter the owner's name into the Sec. Of State LLC Search. Get the Company Presidents Name & Address. Click 'Mgr' button if it appears. If the President Name is still incoclusive, enter that name into the LLC Search.</li>
 
 <li>[[http://www.cookcountyassessor.com/|http://www.cookcountyassessor.com/]]</li>
