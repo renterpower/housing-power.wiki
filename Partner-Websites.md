@@ -7,6 +7,10 @@ Go to Cook County Recorder of Deeds. Drag mouse over 'Search Criteria', click' '
 Enter the owner's name into the Sec. Of State LLC Search. Get the Company Presidents Name & Address. Click 'Mgr' button if it appears. If the President Name is still incoclusive, enter that name into the LLC Search.<br/>
 If the LLC Manager isn’t a person, you can enter that name into the LLC search function</li>
 
+<li>[[http://162.217.184.82/i2/default.aspx|http://162.217.184.82/i2/default.aspx]]<br />
+Find lawsuits at Cook County Recorder of Deeds<br />
+drag mouse over 'Search Criteria', click' Grantor/Grantee Search'</li>
+
 <li>[[http://www.cookcountyassessor.com/|http://www.cookcountyassessor.com/]]</li>
 
 </ul>
