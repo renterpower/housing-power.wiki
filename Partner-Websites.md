@@ -4,7 +4,8 @@ The following websites are used to find information regarding properties.
 <li>[[http://cookrecorder.com/search-our-records/|http://cookrecorder.com/search-our-records/]]<br/>
 Go to Cook County Recorder of Deeds. Drag mouse over 'Search Criteria', click' 'Property Identification Number (PIN) Search'</li>
 <li>[[https://www.ilsos.gov/corporatellc/CorporateLlcController|https://www.ilsos.gov/corporatellc/CorporateLlcController]]<br />
-Enter the owner's name into the Sec. Of State LLC Search. Get the Company Presidents Name & Address. Click 'Mgr' button if it appears. If the President Name is still incoclusive, enter that name into the LLC Search.</li>
+Enter the owner's name into the Sec. Of State LLC Search. Get the Company Presidents Name & Address. Click 'Mgr' button if it appears. If the President Name is still incoclusive, enter that name into the LLC Search.<br/>
+If the LLC Manager isn’t a person, you can enter that name into the LLC search function</li>
 
 <li>[[http://www.cookcountyassessor.com/|http://www.cookcountyassessor.com/]]</li>
 
