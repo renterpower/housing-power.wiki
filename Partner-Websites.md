@@ -19,3 +19,5 @@ subscription based
 <li>[[http://www.cookcountyassessor.com/|http://www.cookcountyassessor.com/]]</li>
 
 </ul>
+<ul>
+<li>[[Step by Step document | https://docs.google.com/document/d/13urw2kMIBN0fqV4mhwYJiZEkzR-4aTAJ5cjPpWKieek/edit?usp=sharing]]</li>
