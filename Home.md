@@ -26,5 +26,19 @@ The winning team worked towards developing an automated process that would begin
 
 [Video presentation about project at Chi Hack Night](https://www.youtube.com/embed/McLo3_Hsr78)
 
+## Websites used for process
+
+[News Chicago](http://newschicago.org/)
+
+[Cook County Recorder of Deeds](http://cookrecorder.com/search-our-records/)
+
+[Cook County Clerk of Court](http://www.cookcountyclerkofcourt.org/?section=CASEINFOPage&CASEINFOPage=2400)
+
+[Cook County Assessor](http://www.cookcountyassessor.com/)
+
+[Realinfo](http://www.realinfo.net/)
+
+[Illinois Secretary of State](https://www.ilsos.gov/corporatellc/CorporateLlcController)
+
 
 
