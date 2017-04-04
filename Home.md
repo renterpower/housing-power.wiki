@@ -10,6 +10,18 @@ The winning team worked towards developing an automated process that would begin
 ## RELEVANT LINKS
 [Google Drive folder](https://drive.google.com/drive/folders/0B0L730TvH0QYUXQ2QWgwcll6U0E?usp=sharing)
 
+[Meeting Notes](https://docs.google.com/document/d/11JHT86ehtJa3SmoWnRJFE85GMHTqLjhAazUckLND6Eo/edit?usp=sharing)
+
+[Problem Narrative (background on housing issue)](https://docs.google.com/document/d/1fFoDjZUd_iAR5CzvvwhjVDaib9Z6qftMBluCBYAvij4/edit?usp=sharing)
+
+[Steps for Finding Developer's Name](https://docs.google.com/document/d/13urw2kMIBN0fqV4mhwYJiZEkzR-4aTAJ5cjPpWKieek/edit?usp=sharing)
+
+[Research Chart/Steps/URLs](https://docs.google.com/document/d/1L1aOHzXS9yeMYg-UQMbbWgDHxyXRhvrT6L9hE3YDodk/edit?usp=sharing)
+
+[Worksheet Copy](https://docs.google.com/document/d/1F_CGV3bUWYv5-hLzjTtj7eIk2mNB2rhZy20_-VSadPk/edit?usp=sharing)
+
+[Deed Glossary](https://docs.google.com/document/d/1ig7axF3SazFH6q66Rr0x0c1oQcBe3t6dCvJEK1A3UlY/edit?usp=sharing)
+
 [Slideshow about project](https://docs.google.com/presentation/d/1IhKCs-UcfAtj8a6_gjUaTWK4K0wEAfv_SXlytJwX7wo/pub?start=false&loop=false&delayms=3000)
 
 [Video presentation about project at Chi Hack Night](https://www.youtube.com/embed/McLo3_Hsr78)
