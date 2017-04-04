@@ -7,8 +7,12 @@ The team “How can we leverage technology to build renter power?" Current housi
 
 The winning team worked towards developing an automated process that would begin with just the address of a building. The team’s long-term goal is to automate this entire workflow. This workflow will contain several steps, and make use of REST APIs for all external data sources, and will output one final report with as many data points(e.g. landlord name, lender bank) as possible on a given input (e.g. address). The team envisions using cloud services like AWS for its architecture. The primary user for this workflow would be housing advocates, who would use this website to develop direct action to support tenants.
 
-## RELEVANT LINKS
+## RELEVANT FILES
 [Google Drive folder](https://drive.google.com/drive/folders/0B0L730TvH0QYUXQ2QWgwcll6U0E?usp=sharing)
+
+[Slideshow about project](https://docs.google.com/presentation/d/1IhKCs-UcfAtj8a6_gjUaTWK4K0wEAfv_SXlytJwX7wo/pub?start=false&loop=false&delayms=3000)
+
+[Video presentation about project at Chi Hack Night](https://www.youtube.com/embed/McLo3_Hsr78)
 
 [Meeting Notes](https://docs.google.com/document/d/11JHT86ehtJa3SmoWnRJFE85GMHTqLjhAazUckLND6Eo/edit?usp=sharing)
 
@@ -22,11 +26,7 @@ The winning team worked towards developing an automated process that would begin
 
 [Deed Glossary](https://docs.google.com/document/d/1ig7axF3SazFH6q66Rr0x0c1oQcBe3t6dCvJEK1A3UlY/edit?usp=sharing)
 
-[Slideshow about project](https://docs.google.com/presentation/d/1IhKCs-UcfAtj8a6_gjUaTWK4K0wEAfv_SXlytJwX7wo/pub?start=false&loop=false&delayms=3000)
-
-[Video presentation about project at Chi Hack Night](https://www.youtube.com/embed/McLo3_Hsr78)
-
-## Websites used for process
+## WEBSITES USED FOR PROCESS
 
 [News Chicago](http://newschicago.org/)
 
