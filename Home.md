@@ -22,6 +22,8 @@ The winning team worked towards developing an automated process that would begin
 
 [Research Chart/Steps/URLs](https://docs.google.com/document/d/1L1aOHzXS9yeMYg-UQMbbWgDHxyXRhvrT6L9hE3YDodk/edit?usp=sharing)
 
+[Cook County Useful Internet Links](https://docs.google.com/document/d/1Kgn61QPdj8yOTDvVWk8Vb2gudBFJF6bjtIePR4AhOZ4/edit?usp=sharing)
+
 [Worksheet Copy](https://docs.google.com/document/d/1F_CGV3bUWYv5-hLzjTtj7eIk2mNB2rhZy20_-VSadPk/edit?usp=sharing)
 
 [Deed Glossary](https://docs.google.com/document/d/1ig7axF3SazFH6q66Rr0x0c1oQcBe3t6dCvJEK1A3UlY/edit?usp=sharing)
